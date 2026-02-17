@@ -1,0 +1,26 @@
+recipe_id,recipe_name,calories,fat,carbohydrates,protein,fiber,sodium,image_url
+1,Quinoa Khichdi,150,5,20,10,5,100,i1.jpg
+2,Brown Rice Pulao,250,8,40,8,8,150,i2.jpg
+3,Palak Paneer (Low Fat),180,4,30,15,7,120,i3.jpg
+4,Lentil Soup,100,3,15,6,5,150,i4.jpg
+5,Chickpea Salad,250,8,35,8,8,180,i5.jpg
+6,Vegetable Upma,220,6,35,12,8,200,i6.jpg
+7,Cucumber Raita,150,7,30,10,7,180,i7.jpg
+8,Tomato Soup,200,8,25,14,6,150,i8.jpg
+9,Carrot Halwa (Diet),300,15,40,12,8,230,i9.jpg
+10,Capsicum Stir Fry,250,10,45,10,7,220,i10.jpg
+11,Ginger Tea,180,9,35,15,5,170,i11.jpg
+12,Garlic Soup,220,10,35,18,6,180,i12.jpg
+13,Turmeric Milk,240,8,30,16,7,200,i13.jpg
+14,Cumin Rice,250,6,40,12,8,210,i14.jpg
+15,Chana Masala,180,9,30,14,7,180,i15.jpg
+16,Curry Leaves Chutney,210,5,25,10,5,200,i16.jpg
+17,Coriander Chutney,150,4,20,12,5,150,i17.jpg
+18,Yogurt Smoothie,200,5,30,10,6,170,i18.jpg
+19,Vegetable Soup,230,7,35,15,8,180,i19.jpg
+20,Olive Oil Dressing,260,8,40,18,6,200,i20.jpg
+21,Spinach Dal,190,6,28,13,7,170,i21.jpg
+22,Lemon Rice,240,7,38,11,6,190,i22.jpg
+23,Paneer Bhurji (Low Fat),220,9,20,18,5,200,i23.jpg
+24,Vegetable Khichdi,210,6,32,14,7,180,i24.jpg
+25,Masala Tea (Light),160,5,22,8,4,140,i25.jpg

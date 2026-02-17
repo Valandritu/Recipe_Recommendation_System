@@ -1,0 +1,31 @@
+ingredient_id,ingredient_name,category
+1,quinoa,grain
+2,moong dal,pulse
+3,spinach,vegetable
+4,carrots,vegetable
+5,ginger,spice
+6,garlic,spice
+7,cumin seeds,spice
+8,mustard seeds,spice
+9,olive oil,fat
+10,brown rice,grain
+11,capsicum,vegetable
+12,peas,vegetable
+13,chickpeas,pulse
+14,low-fat yogurt,dairy
+15,semolina,grain
+16,tomatoes,vegetable
+17,curry leaves,herb
+18,onions,vegetable
+19,green chilies,spice
+20,turmeric powder,spice
+21,black pepper,spice
+22,lemon juice,acid
+23,coriander leaves,herb
+24,paneer (low-fat),dairy
+25,lentils,pulse
+26,milk,liquid
+27,cardamom powder,spice
+28,tea leaves,beverage
+29,mixed vegetables,vegetable
+30,rice,grain
